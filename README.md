@@ -25,7 +25,7 @@ Git, GitHub, automated testing, CI/CD and deployment.
 |------|------|
 | Ritesh | Developer + CI/CD |
 | Shashwat | Developer + Testing |
-| Hirdeypal Singh | Developer + SCM |
+| Subhasmita | Developer + SCM |
 
 ## Technologies Used
 
